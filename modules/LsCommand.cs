@@ -15,7 +15,7 @@ public class LsCommand : ICommand
 			string[] dirs = Directory.GetDirectories(targetDir);
 			string[] files = Directory.GetFiles(targetDir);
 
-			Console.WriteLine($"/nListing for: {targetDir}/n");
+			Console.WriteLine($"\nListing for: {targetDir}\n");
 
 			foreach (var dir in dirs)
 			{

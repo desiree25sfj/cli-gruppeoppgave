@@ -1,5 +1,4 @@
 ﻿using System.IO.Compression;
-using System.Windows.Input;
 
 Console.WriteLine("Hello, World!");
 if (args.Length == 0)
@@ -14,8 +13,8 @@ string[] commandArgs = args.Skip(1).ToArray();
 ICommand? command = commandName switch
 {
 	"cat" => new CatCommand(),
-	"ls" => new LsComman(),
-	"head" => HeadComman(),
+	"ls" => new LsCommand(),
+	"head" => new HeadCommand(),
 };
 
 if (command == null)

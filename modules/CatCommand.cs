@@ -1,5 +1,3 @@
-using System.Windows.Input;
-
 public class CatCommand : ICommand
 {
 	public void Execute(string[] args)
