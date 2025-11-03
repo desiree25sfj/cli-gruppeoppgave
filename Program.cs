@@ -1,6 +1,5 @@
 ﻿using System.IO.Compression;
 
-Console.WriteLine("Hello, World!");
 if (args.Length == 0)
 {
 	Console.WriteLine("Which command would you like to execute?");
@@ -15,6 +14,7 @@ ICommand? command = commandName switch
 	"cat" => new CatCommand(),
 	"ls" => new LsCommand(),
 	"head" => new HeadCommand(),
+	_      => null
 };
 
 if (command == null)
